@@ -5,12 +5,13 @@
   --border: rgba(255, 255, 255, 0.11);
   --text: #f5f7fb;
   --muted: #9aa3b5;
-  --accent: #f5b942;
-  --accent-hover: #e2a224;
+  --accent:#A00029 ;
+  --accent-hover:  #f5f7fb;
   --star-off: #3a4152;
   --star-hover: #ffd479;
   --ok: #38d977;
   --err: #ff6b6b;
+ 
 }
 
 * {
