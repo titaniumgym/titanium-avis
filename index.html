@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titanium Gym — Avis & Évaluation</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="logo-wrap">
+        <img src="logo.jpeg" alt="Logo Titanium Gym" class="brand-logo" />
+      </div>
+      <span class="badge">TITANIUM GYM</span>
+      <h1>Partage ton expérience</h1>
+      <p>Ton avis est confidentiel et nous aide à améliorer la salle.</p>
+    </header>
+
+    <form id="avisForm" class="card" novalidate>
+      <div class="grid-2">
+        <div class="field">
+          <label for="nomPrenom">Nom </label>
+          <input id="nomPrenom" name="nom" type="text" placeholder="name" />
+        </div>
+
+        <div class="field">
+          <label for="identite">Prénom</label>
+          <input id="identite" name="identite" type="text" placeholder="prénom" />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="commentPositif">Points positifs</label>
+          <textarea id="commentPositif" name="commentPositif" placeholder="Ce que tu as aimé..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="commentNegatif">Points négatifs</label>
+          <textarea id="commentNegatif" name="commentNegatif" placeholder="Ce qu'on peut améliorer..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="commentCoach">Coachs</label>
+          <textarea id="commentCoach" name="commentCoach" placeholder="Disponibilité, suivi, énergie..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="commentService">Service</label>
+          <textarea id="commentService" name="commentService" placeholder="Accueil, propreté, organisation..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="commentTempsTravail">Temps de travail</label>
+          <textarea id="commentTempsTravail" name="commentTempsTravail" placeholder="Horaires d'ouverture, affluence..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="commentMateriel">Matériel</label>
+          <textarea id="commentMateriel" name="commentMateriel" placeholder="Machines, haltères, entretien..."></textarea>
+        </div>
+      </div>
+
+      <div class="rating-box">
+        <label>Note globale</label>
+        <div id="starRating" class="star-rating" role="group" aria-label="Note sur 5">
+          <button type="button" class="star" data-value="1" aria-label="1 étoile">★</button>
+          <button type="button" class="star" data-value="2" aria-label="2 étoiles">★</button>
+          <button type="button" class="star" data-value="3" aria-label="3 étoiles">★</button>
+          <button type="button" class="star" data-value="4" aria-label="4 étoiles">★</button>
+          <button type="button" class="star" data-value="5" aria-label="5 étoiles">★</button>
+        </div>
+        <input id="note" name="note" type="hidden" value="" />
+      </div>
+
+      <button type="submit" class="btn-submit">Envoyer l'avis</button>
+      <div id="statusMessage" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+</body>
+</html>
